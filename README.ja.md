@@ -8,10 +8,11 @@ Mureka V9.6 向けのオリジナルプロンプト 20 個を収録していま�
 
 ## 試聴：Mureka V9.6 で作った曲
 
-3 曲とも 2026 年 12 月 30 日に Freebeat の Mureka V9.6 で生成した最初のテイクで、編集はしていません。
+4 曲とも 2026 年 12 月 30 日に Freebeat の Mureka V9.6 で生成した最初のテイクで、編集はしていません。
 
 | モード | 入力 | 試聴 |
 | --- | --- | --- |
+| 歌詞から生成 | [Saltwater Switchboard](data/prompts/saltwater-switchboard.txt)：このリポジトリの 1 番目のプロンプトをそのまま使用 | [▶ 1:36](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_sgzdr18h2qzyr77pcec5ioysywhktecu/0.mp3) |
 | 歌詞から生成 | スタイル：warm indie folk, acoustic guitar, female vocal。歌詞の冒頭：「Paper boats along the river line」 | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
 | 説明から生成 | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
 | インスト | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |

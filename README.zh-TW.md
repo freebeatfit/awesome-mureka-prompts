@@ -8,10 +8,11 @@
 
 ## 試聽：用 Mureka V9.6 做的歌
 
-三首歌都是 2026 年 12 月 30 日在 Freebeat 上用 Mureka V9.6 做的，第一次生成，沒有剪輯。
+四首歌都是 2026 年 12 月 30 日在 Freebeat 上用 Mureka V9.6 做的，第一次生成，沒有剪輯。
 
 | 用法 | 輸入 | 試聽 |
 | --- | --- | --- |
+| 帶歌詞寫歌 | [Saltwater Switchboard](data/prompts/saltwater-switchboard.txt)，本倉庫第一則提示詞，原樣使用 | [▶ 1:36](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_sgzdr18h2qzyr77pcec5ioysywhktecu/0.mp3) |
 | 帶歌詞寫歌 | 風格：warm indie folk, acoustic guitar, female vocal。歌詞開頭：「Paper boats along the river line」 | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
 | 依描述寫歌 | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
 | 純音樂 | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |

@@ -8,10 +8,11 @@ Mureka V9.6용 오리지널 프롬프트 20개를 모았습니다. 가사로 곡
 
 ## 들어보기: Mureka V9.6로 만든 곡
 
-세 곡 모두 2026년 12월 30일 Freebeat에서 Mureka V9.6로 만든 첫 결과물이며 편집하지 않았습니다.
+네 곡 모두 2026년 12월 30일 Freebeat에서 Mureka V9.6로 만든 첫 결과물이며 편집하지 않았습니다.
 
 | 방식 | 입력 | 듣기 |
 | --- | --- | --- |
+| 가사로 곡 만들기 | [Saltwater Switchboard](data/prompts/saltwater-switchboard.txt): 이 저장소의 첫 번째 프롬프트를 그대로 사용 | [▶ 1:36](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_sgzdr18h2qzyr77pcec5ioysywhktecu/0.mp3) |
 | 가사로 곡 만들기 | 스타일: warm indie folk, acoustic guitar, female vocal. 가사 첫 줄: “Paper boats along the river line” | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
 | 설명으로 곡 만들기 | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
 | 연주곡 | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |
