@@ -2,11 +2,19 @@
 
 [開啟 Freebeat 上的 Mureka V9.6 頁面](https://freebeat.ai/music-generator/mureka-9-6?utm_source=github&utm_medium=awesome_repo&utm_campaign=mureka_9_6)
 
-[立即用 Mureka V9.5 製作歌曲](https://freebeat.ai/music-generator?model=185&utm_source=github&utm_medium=awesome_repo&utm_campaign=mureka_9_6)
-
 收錄 20 則為 Mureka V9.6 撰寫的原創提示詞，包含帶歌詞寫歌、依描述寫歌與純音樂，涵蓋六種語言。
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [安裝 Skill](SKILL.md)
+
+## 試聽：用 Mureka V9.6 做的歌
+
+三首歌都是 2026 年 12 月 30 日在 Freebeat 上用 Mureka V9.6 做的，第一次生成，沒有剪輯。
+
+| 用法 | 輸入 | 試聽 |
+| --- | --- | --- |
+| 帶歌詞寫歌 | 風格：warm indie folk, acoustic guitar, female vocal。歌詞開頭：「Paper boats along the river line」 | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
+| 依描述寫歌 | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
+| 純音樂 | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |
 
 ## Mureka V9.6 的限制
 

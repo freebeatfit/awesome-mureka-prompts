@@ -2,8 +2,6 @@
 
 [Open the Mureka V9.6 page on Freebeat](https://freebeat.ai/music-generator/mureka-9-6?utm_source=github&utm_medium=awesome_repo&utm_campaign=mureka_9_6)
 
-[Make a song now with Mureka V9.5](https://freebeat.ai/music-generator?model=185&utm_source=github&utm_medium=awesome_repo&utm_campaign=mureka_9_6)
-
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Install the skill](SKILL.md)
 
 Twenty original prompts for Mureka V9.6. They cover lyrics, song descriptions, and instrumentals in six languages.
@@ -11,6 +9,16 @@ Twenty original prompts for Mureka V9.6. They cover lyrics, song descriptions, a
 | In this repo | On Freebeat |
 | --- | --- |
 | Read the full prompt text, copy a prompt file, and adapt the idea | Open the Mureka V9.6 page and paste the prompt into the matching fields |
+
+## Listen: made on Mureka V9.6
+
+Three songs made on Freebeat with Mureka V9.6 on December 30, 2026, first take, unedited.
+
+| Way | What went in | Listen |
+| --- | --- | --- |
+| Lyrics to song | Style: warm indie folk, acoustic guitar, female vocal. Lyrics open with “Paper boats along the river line” | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
+| Description only | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
+| Instrumental | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |
 
 ## Mureka V9.6 limits
 
