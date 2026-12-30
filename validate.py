@@ -29,7 +29,12 @@ for entry in prompts:
     style = entry["style"]
     assert isinstance(style, str) and style.strip(), slug
     assert isinstance(entry["language"], str) and entry["language"] in expected_languages, slug
-    assert entry["preview"] is None and entry["model"] is None, f"Preview/model must be null: {slug}"
+    preview = entry["preview"]
+    assert (preview is None) == (entry["model"] is None), f"Preview and model go together: {slug}"
+    if preview is not None:
+        assert entry["model"] == "Mureka V9.6", f"Preview must be made on Mureka V9.6: {slug}"
+        assert preview.startswith("https://fb-video-n3.freebeat.ai/") and preview.endswith(".mp3"), f"Invalid preview: {slug}"
+        assert f"]({preview})" in readme, f"Preview not linked in README.md: {slug}"
     assert entry["creator"] == "Freebeat", slug
 
     lyrics = entry["lyrics"]
@@ -81,4 +86,4 @@ for doc in ("README.zh-CN.md", "README.zh-TW.md", "README.ja.md", "README.ko.md"
     assert doc_file.is_file() and doc_file.stat().st_size > 0, doc
 
 print(f"Verified {len(prompts)} prompt entries: 8 lyrics2song, 6 prompt2song, 6 instrumental.")
-print("Verified 20 prompt files, limits, exact text, links, and null preview/model fields.")
+print("Verified 20 prompt files, limits, exact text, links, and previews.")

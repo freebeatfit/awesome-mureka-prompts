@@ -8,8 +8,8 @@
     "language": "en",
     "vocal_gender": "male",
     "suggested_duration_sec": 210,
-    "preview": null,
-    "model": null,
+    "preview": "https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_sgzdr18h2qzyr77pcec5ioysywhktecu/0.mp3",
+    "model": "Mureka V9.6",
     "prompt_file": "data/prompts/saltwater-switchboard.txt",
     "creator": "Freebeat",
     "try_url": "https://freebeat.ai/music-generator/mureka-9-6?utm_source=github&utm_medium=awesome_repo&utm_campaign=mureka_9_6#saltwater-switchboard"

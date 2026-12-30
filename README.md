@@ -12,10 +12,11 @@ Twenty original prompts for Mureka V9.6. They cover lyrics, song descriptions, a
 
 ## Listen: made on Mureka V9.6
 
-Three songs made on Freebeat with Mureka V9.6 on December 30, 2026, first take, unedited.
+Four songs made on Freebeat with Mureka V9.6 on December 30, 2026, first take, unedited.
 
 | Way | What went in | Listen |
 | --- | --- | --- |
+| Lyrics to song | [Saltwater Switchboard](data/prompts/saltwater-switchboard.txt), the first prompt below, used as written | [▶ 1:36](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_sgzdr18h2qzyr77pcec5ioysywhktecu/0.mp3) |
 | Lyrics to song | Style: warm indie folk, acoustic guitar, female vocal. Lyrics open with “Paper boats along the river line” | [▶ 2:28](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_qnilxuv3ytkcn7esnr9m8eixd0vxcoe8/0.mp3) |
 | Description only | warm indie folk song about paper lanterns over a harbor, female vocal, acoustic guitar | [▶ 1:58](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_pj5pju81d33oiya3ekqdt4dbdplkahh8/0.mp3) |
 | Instrumental | calm lo-fi piano with soft vinyl crackle, slow tempo | [▶ 2:01](https://fb-video-n3.freebeat.ai/lmp/generated/audio/2026/12/30/audio_l5qshaztgjupuky9grb1t04tjmhljlkn/0.mp3) |
